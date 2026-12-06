@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "pomodoro extention",
+  "version": "1.0.0",
+  "description": "pomodoro timer for  Chrome browser extension",
+
+  "permissions": [
+    "storage"
+  ],
+
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "My Extension"
+  },
+
+  "background": {
+    "service_worker": "service-worker.js"
+  }
+}
