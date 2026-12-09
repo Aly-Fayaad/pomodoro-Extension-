@@ -1,24 +1,33 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Say Hi</title>
+  <meta charset="utf-8">
+  <title>Pomodoro Timer</title>
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
   <div id="header">
-    <button>Pomodoro</button>
-    <button>short Break</button>
-    <button>Long Break</button>
+    <button class="mode active" data-mode="pomodoro" type="button">Pomodoro</button>
+    <button class="mode" data-mode="short" type="button">Short Break</button>
+    <button class="mode" data-mode="long" type="button">Long Break</button>
   </div>
 
   <div id="timer">
     <span id="minutes">25</span>:<span id="seconds">00</span>
   </div>
 
-  <button id="start">Start</button>
+  <div id="controls">
+    <button id="start" type="button">Start</button>
+    <button id="reset" type="button">Reset</button>
+  </div>
 
-  <p id="result"></p>
+  <div id="settings">
+    <label for="pomodoro-minutes">Pomodoro length</label>
+    <input id="pomodoro-minutes" type="number" min="1" max="180" step="1" value="25">
+    <span>min</span>
+  </div>
+
+  <p id="status">Focus for 25 minutes.</p>
 
   <script src="popup.js"></script>
 </body>
